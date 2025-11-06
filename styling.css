@@ -1,0 +1,53 @@
+a {
+color:aquamarine;
+text-decoration: none;
+}
+
+a:hover{ color:blanchedalmond;
+}
+
+a:visited{
+    color:blueviolet;
+}
+
+a:active{
+    color:black;
+}
+
+
+button{
+    background-color: aquamarine;
+    padding: 15px;
+    border-radius:25px;
+}
+
+button:hover{
+    color:beige;
+}
+
+input{
+    border:3px dotted pink;
+    background-color: rgba(255, 205, 205, 0.687);
+    
+}
+
+input:focus{
+    border: 2px solid black;
+}
+
+.card p{
+    color: azure;
+}
+
+.card h3{
+    background-color: bisque;
+    padding:25px;
+}
+
+.card p:hover{
+    color:antiquewhite
+}
+
+.card{
+    margin: 40px;
+}
